@@ -7,6 +7,7 @@ I am a Master's candidate in Computer Science and Engineering with an establishe
 ### 🚀 What I'm currently working on
 * 💻 Working as a **Blockchain Developer** at Nova Blockchain Lab.
 * 🎓 Pursuing my **Master in Computer Science and Engineering** at Instituto Superior Técnico.
+* 👨‍🏫 Working as a **Teaching Assistant** (Operating Systems and Distributed Systems) at Instituto Superior Técnico.
 * 🤖 Developing **Nos AI Eleitor**, an AI platform utilizing a RAG architecture to promote political literacy.
 
 ### 🛠️ Tech Stack & Tools
