@@ -1,6 +1,6 @@
 # Hi, I'm Edson da Veiga 👋
 
-**Security and Systems Specialist | MSc in Computer Science & Engineering (Cyber Security, IST)**
+**Cybersecurity and Systems Specialist | MSc in Computer Science & Engineering (Cyber Security, IST)**
 
 Cyber Security and Systems Specialist at Portugal's National Cyber Security Centre (CNCS), with an MSc in Computer Science and Engineering (Cyber Security specialisation) from Instituto Superior Técnico and three years administering and hardening enterprise Windows and Linux environments. Previously audited and built production smart contracts at Nova Blockchain Lab, taught Operating Systems and Distributed Systems at IST, and researched cross-chain interoperability at INESC-ID.
 
